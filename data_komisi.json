@@ -1,0 +1,156 @@
+[
+    {
+        "kode": "ART-101",
+        "artist_id": "shuganaii",
+        "nama_artist": "Shuganaii",
+        "klien": "Salsa Anissa Fitri",
+        "gaya": "Chibi",
+        "detail_custom": "",
+        "paket": "Full Body",
+        "background": "Polos \/ Transparan",
+        "total": 515000,
+        "dp": 257500,
+        "harga_deal": true,
+        "tahap_index": 3,
+        "jumlah_revisi": 4,
+        "file_referensi": [
+            "ref_6b0accd62b8be.png",
+            "ref_6b0accd62c08d.jpeg"
+        ],
+        "catatan": "blrhy",
+        "log_progres": [
+            {
+                "pengirim": "sistem",
+                "tipe": "order",
+                "tahap": "Antre",
+                "catatan": "Pesanan dikirim dengan estimasi awal Rp 70.000 (menunggu deal harga dari artist).",
+                "gambar": "",
+                "waktu": "28 Nov 2026 13:45"
+            },
+            {
+                "pengirim": "artist",
+                "tipe": "bayar",
+                "tahap": "Antre",
+                "catatan": "Artist mencatat pembayaran sebesar Rp 20.000 (Total masuk: Rp 20.000).",
+                "gambar": "",
+                "waktu": "28 Nov 2026 13:49"
+            },
+            {
+                "pengirim": "artist",
+                "tipe": "deal",
+                "tahap": "Antre",
+                "catatan": "Harga deal final disepakati sebesar Rp 70.000.",
+                "gambar": "",
+                "waktu": "28 Nov 2026 13:49"
+            },
+            {
+                "pengirim": "artist",
+                "tipe": "tahap",
+                "tahap": "Sketch",
+                "catatan": "Progres pengerjaan berlanjut ke tahap: Sketch.",
+                "gambar": "",
+                "waktu": "28 Nov 2026 13:49"
+            },
+            {
+                "pengirim": "client",
+                "tipe": "bayar",
+                "tahap": "Sketch",
+                "catatan": "Client melunasi sisa pembayaran (Rp 50.000).",
+                "gambar": "",
+                "waktu": "28 Nov 2026 13:51"
+            },
+            {
+                "pengirim": "artist",
+                "tipe": "wip",
+                "tahap": "Sketch",
+                "catatan": "ini ya kak",
+                "gambar": "file_6b0acea56755e.png",
+                "waktu": "28 Nov 2026 13:52"
+            },
+            {
+                "pengirim": "artist",
+                "tipe": "deal",
+                "tahap": "Sketch",
+                "catatan": "Harga deal final disepakati sebesar Rp 500.000.",
+                "gambar": "",
+                "waktu": "28 Nov 2026 13:53"
+            },
+            {
+                "pengirim": "client",
+                "tipe": "bayar",
+                "tahap": "Sketch",
+                "catatan": "Client mengirim konfirmasi pembayaran sebesar Rp 180.000 (Total masuk: Rp 250.000).",
+                "gambar": "",
+                "waktu": "28 Nov 2026 13:54"
+            },
+            {
+                "pengirim": "client",
+                "tipe": "revisi",
+                "tahap": "Sketch",
+                "catatan": "aduh kak kurang nganu [Revisi ke-1 dari 3 kuota gratis]",
+                "gambar": "",
+                "waktu": "28 Nov 2026 13:54"
+            },
+            {
+                "pengirim": "artist",
+                "tipe": "wip",
+                "tahap": "Sketch",
+                "catatan": "olrek",
+                "meta_info": "",
+                "gambar": "",
+                "waktu": "28 Nov 2026 15:38"
+            },
+            {
+                "pengirim": "client",
+                "tipe": "revisi",
+                "tahap": "Sketch",
+                "catatan": "udah bagus kak",
+                "meta_info": "Revisi ke-2 dari 3 kuota gratis",
+                "gambar": "",
+                "waktu": "28 Nov 2026 15:48"
+            },
+            {
+                "pengirim": "client",
+                "tipe": "revisi",
+                "tahap": "Sketch",
+                "catatan": "hawlo\\",
+                "meta_info": "Revisi ke-3 dari 3 kuota gratis",
+                "gambar": "",
+                "waktu": "28 Nov 2026 15:58"
+            },
+            {
+                "pengirim": "client",
+                "tipe": "revisi",
+                "tahap": "Sketch",
+                "catatan": "adoy",
+                "meta_info": "Revisi ke-4 \u00b7 tambahan biaya +Rp 15.000",
+                "gambar": "",
+                "waktu": "28 Nov 2026 15:58"
+            },
+            {
+                "pengirim": "sistem",
+                "tipe": "bayar",
+                "tahap": "Sketch",
+                "catatan": "Client mengirim konfirmasi pembayaran sebesar Rp 7.500 (Total masuk: Rp 257.500).",
+                "gambar": "",
+                "waktu": "28 Nov 2026 15:59"
+            },
+            {
+                "pengirim": "sistem",
+                "tipe": "tahap",
+                "tahap": "Lineart",
+                "catatan": "Progres pengerjaan berlanjut ke tahap: Lineart.",
+                "gambar": "",
+                "waktu": "28 Nov 2026 15:59"
+            },
+            {
+                "pengirim": "sistem",
+                "tipe": "tahap",
+                "tahap": "Coloring",
+                "catatan": "Progres pengerjaan berlanjut ke tahap: Coloring.",
+                "gambar": "",
+                "waktu": "28 Nov 2026 15:59"
+            }
+        ]
+    }
+]
