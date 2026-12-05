@@ -1,0 +1,441 @@
+[
+    {
+        "id": "shuganaii",
+        "nama": "Shuganaii",
+        "foto": "file_6b0bf4eed7d14.jpeg",
+        "bio": "Kami tidak pernah meragukan client, meski permintaannya aneh-aneh",
+        "hashtags": [
+            "rigging",
+            "oc",
+            "fanart",
+            "mecha",
+            "furry",
+            "2Dlive"
+        ],
+        "status_slot": "Closed",
+        "instagram": "",
+        "tiktok": "",
+        "popup_tema": {
+            "bg_mode": "gambar",
+            "bg_warna": "#a5a6b6",
+            "bg_gambar": "file_6b0ace42904f8.jpg",
+            "bg_scale": 100,
+            "bg_opacity": 65,
+            "bg_x": 0,
+            "bg_y": 0,
+            "btn_warna": "#938fc7",
+            "btn_teks": "#ffffff"
+        },
+        "kebijakan": {
+            "syarat_bayar": "lunas_awal",
+            "persen_dp": 70,
+            "persen_refund_dp": 0,
+            "max_revisi": 0,
+            "aksi_over_limit": "tolak",
+            "biaya_revisi": 15000
+        },
+        "katalog": {
+            "gambar_panduan": {
+                "Normal": "",
+                "Chibi": ""
+            },
+            "Normal": {
+                "Headshot": 50000,
+                "Bust Up": 75000,
+                "Full Body": 100000
+            },
+            "Chibi": {
+                "Headshot": 35000,
+                "Bust Up": 50000,
+                "Full Body": 70000
+            },
+            "Custom": {
+                "aktif": true,
+                "items": [
+                    {
+                        "nama": "Mecha",
+                        "harga": 150000
+                    },
+                    {
+                        "nama": "Character Sheet",
+                        "harga": 200000
+                    }
+                ]
+            }
+        },
+        "background": {
+            "Polos / Transparan": 0,
+            "Simple Background": 20000,
+            "Detailed Background": 50000
+        },
+        "portofolio": [
+            {
+                "judul": "OC",
+                "kategori": "Normal - Half body",
+                "gambar": "file_6b0bf5456cb38.jpeg"
+            },
+            {
+                "judul": "OC",
+                "kategori": "Normal - Full body",
+                "gambar": "file_6b0bf55711480.jpeg"
+            },
+            {
+                "judul": "OC",
+                "kategori": "Normal - Bust up",
+                "gambar": "file_6b0bf586277c9.jpeg"
+            },
+            {
+                "judul": "Mecha",
+                "kategori": "Chibi - Full body",
+                "gambar": "file_6b0bf832e1579.png"
+            }
+        ],
+        "foto_scale": 113,
+        "foto_opacity": 100,
+        "hashtags_dont": [],
+        "styles": [
+            {
+                "id": "st_normal",
+                "nama": "Normal",
+                "deskripsi": "Proporsi standar ilustrasi",
+                "gambar_panduan": "",
+                "panduan_scale": 100,
+                "panduan_opacity": 100,
+                "zona": [
+                    {
+                        "nama": "Headshot",
+                        "harga": 50000,
+                        "top": 0,
+                        "height": 30
+                    },
+                    {
+                        "nama": "Bust Up",
+                        "harga": 75000,
+                        "top": 30,
+                        "height": 32
+                    },
+                    {
+                        "nama": "Full Body",
+                        "harga": 100000,
+                        "top": 62,
+                        "height": 38
+                    }
+                ]
+            },
+            {
+                "id": "st_chibi",
+                "nama": "Chibi",
+                "deskripsi": "Karakter mungil & ekspresif",
+                "gambar_panduan": "",
+                "panduan_scale": 100,
+                "panduan_opacity": 100,
+                "zona": [
+                    {
+                        "nama": "Headshot",
+                        "harga": 35000,
+                        "top": 0,
+                        "height": 30
+                    },
+                    {
+                        "nama": "Bust Up",
+                        "harga": 50000,
+                        "top": 30,
+                        "height": 32
+                    },
+                    {
+                        "nama": "Full Body",
+                        "harga": 70000,
+                        "top": 62,
+                        "height": 38
+                    }
+                ]
+            },
+            {
+                "id": "st_custom",
+                "nama": "Spesialisasi Custom",
+                "deskripsi": "Layanan khusus sesuai keahlian artist",
+                "gambar_panduan": "",
+                "panduan_scale": 100,
+                "panduan_opacity": 100,
+                "zona": [
+                    {
+                        "nama": "Mecha",
+                        "harga": 150000,
+                        "top": 0,
+                        "height": 50
+                    },
+                    {
+                        "nama": "Character Sheet",
+                        "harga": 200000,
+                        "top": 50,
+                        "height": 50
+                    }
+                ]
+            }
+        ],
+        "foto_x": 0,
+        "foto_y": 4,
+        "slot_mode": "unlimited",
+        "sisa_slot": 5
+    },
+    {
+        "id": "reonnel",
+        "nama": "Reonnel",
+        "foto": "file_6b0b0f4721f67.jpg",
+        "foto_scale": 100,
+        "foto_opacity": 100,
+        "bio": "An artist who only can draw beautiful man not a MAN",
+        "hashtags": [
+            "anycouple",
+            "oc",
+            "fanart",
+            "neostyle",
+            "simplemecha",
+            "simplebloody"
+        ],
+        "hashtags_dont": [
+            "oldpeople",
+            "furry"
+        ],
+        "status_slot": "Open",
+        "instagram": "",
+        "tiktok": "",
+        "popup_tema": {
+            "bg_mode": "gambar",
+            "bg_warna": "#b3d8f4",
+            "bg_gambar": "file_6b0b2827c2a17.jpg",
+            "bg_scale": 100,
+            "bg_opacity": 65,
+            "bg_x": 0,
+            "bg_y": 0,
+            "btn_warna": "#4894e5",
+            "btn_teks": "#ffffff"
+        },
+        "kebijakan": {
+            "syarat_bayar": "dp_sketch",
+            "persen_dp": 50,
+            "persen_refund_dp": 0,
+            "max_revisi": 3,
+            "aksi_over_limit": "charge",
+            "biaya_revisi": 5000
+        },
+        "styles": [
+            {
+                "id": "st_normal",
+                "nama": "Normal",
+                "deskripsi": "Proporsi standar anime / ilustrasi karakter",
+                "gambar_panduan": "guide_6b0b058cbdacc.png",
+                "panduan_scale": 98,
+                "panduan_opacity": 100,
+                "panduan_x": 0,
+                "panduan_y": 0,
+                "zona": [
+                    {
+                        "nama": "Headshot",
+                        "harga": 70000,
+                        "cutoff": 18,
+                        "top": 0,
+                        "height": 18
+                    },
+                    {
+                        "nama": "Bust Up",
+                        "harga": 80000,
+                        "cutoff": 27,
+                        "top": 0,
+                        "height": 27
+                    },
+                    {
+                        "nama": "Half body",
+                        "harga": 110000,
+                        "cutoff": 43,
+                        "top": 0,
+                        "height": 43
+                    },
+                    {
+                        "nama": "Knee up",
+                        "harga": 150000,
+                        "cutoff": 65,
+                        "top": 0,
+                        "height": 65
+                    },
+                    {
+                        "nama": "Full body",
+                        "harga": 200000,
+                        "cutoff": 100,
+                        "top": 0,
+                        "height": 100
+                    }
+                ]
+            },
+            {
+                "id": "st_chibi",
+                "nama": "Chibi",
+                "deskripsi": "Karakter mungil & ekspresif",
+                "gambar_panduan": "guide_6b0b05ab58ac5.png",
+                "panduan_scale": 107,
+                "panduan_opacity": 100,
+                "panduan_x": 0,
+                "panduan_y": 2,
+                "zona": [
+                    {
+                        "nama": "Headshot",
+                        "harga": 30000,
+                        "cutoff": 52,
+                        "top": 0,
+                        "height": 52
+                    },
+                    {
+                        "nama": "Halfbody",
+                        "harga": 50000,
+                        "cutoff": 68,
+                        "top": 0,
+                        "height": 68
+                    },
+                    {
+                        "nama": "Fullbody",
+                        "harga": 50000,
+                        "cutoff": 100,
+                        "top": 0,
+                        "height": 100
+                    }
+                ]
+            }
+        ],
+        "background": {
+            "Polos / Transparan": 0,
+            "Simple Background": 20000,
+            "Detailed Background": 50000
+        },
+        "portofolio": [
+            {
+                "judul": "Commission sample (OC)",
+                "kategori": "Normal - Half body",
+                "gambar": "file_6b0af1c9abded.jpeg"
+            },
+            {
+                "judul": "Commission sample",
+                "kategori": "Normal - Bust up",
+                "gambar": "file_6b0af1f20d97e.jpeg"
+            },
+            {
+                "judul": "OC",
+                "kategori": "Chibi - Full body",
+                "gambar": "file_6b0af218a35a8.jpeg"
+            },
+            {
+                "judul": "Commission sample (OC)",
+                "kategori": "Normal - Bust up",
+                "gambar": "file_6b0af23047580.jpeg"
+            },
+            {
+                "judul": "Commission sample (FanArt)",
+                "kategori": "NeonSytle - Half body",
+                "gambar": "file_6b0af280352c9.jpeg"
+            },
+            {
+                "judul": "OC",
+                "kategori": "Normal - Full body",
+                "gambar": "file_6b0af29c7be2e.jpeg"
+            }
+        ],
+        "foto_x": 0,
+        "foto_y": 0,
+        "slot_mode": "limited",
+        "sisa_slot": 3
+    },
+    {
+        "id": "art_6b111bae15f4e",
+        "nama": "lala",
+        "bio": "Ilustrator 2D siap menerima komisi karakter.",
+        "status_slot": null,
+        "slot_mode": "unlimited",
+        "sisa_slot": 5,
+        "instagram": "",
+        "tiktok": "",
+        "foto": "",
+        "foto_scale": 100,
+        "foto_opacity": 100,
+        "foto_x": 0,
+        "foto_y": 0,
+        "hashtags": [
+            "anime",
+            "oc",
+            "ilustrasi"
+        ],
+        "hashtags_dont": [],
+        "portofolio": [],
+        "styles": [
+            {
+                "id": "st_normal",
+                "nama": "Normal",
+                "deskripsi": "Ilustrasi karakter proporsi penuh dengan shading detail.",
+                "gambar_panduan": "",
+                "panduan_scale": 100,
+                "panduan_opacity": 100,
+                "panduan_x": 0,
+                "panduan_y": 0,
+                "zona": [
+                    {
+                        "nama": "Headshot",
+                        "harga": 70000,
+                        "cutoff": 22,
+                        "top": 0,
+                        "height": 22
+                    },
+                    {
+                        "nama": "Bust Up",
+                        "harga": 80000,
+                        "cutoff": 38,
+                        "top": 0,
+                        "height": 38
+                    },
+                    {
+                        "nama": "Half Body",
+                        "harga": 110000,
+                        "cutoff": 56,
+                        "top": 0,
+                        "height": 56
+                    },
+                    {
+                        "nama": "Knee Up",
+                        "harga": 150000,
+                        "cutoff": 78,
+                        "top": 0,
+                        "height": 78
+                    },
+                    {
+                        "nama": "Full Body",
+                        "harga": 200000,
+                        "cutoff": 100,
+                        "top": 0,
+                        "height": 100
+                    }
+                ]
+            }
+        ],
+        "background": {
+            "Polos / Transparan": 0,
+            "Simple Gradient / Pattern": 15000,
+            "Detailed Background": 45000
+        },
+        "kebijakan": {
+            "syarat_bayar": "dp_sketch",
+            "persen_dp": 50,
+            "persen_refund_dp": 0,
+            "max_revisi": 3,
+            "aksi_over_limit": "charge",
+            "biaya_revisi": 15000
+        },
+        "popup_tema": {
+            "bg_mode": "warna",
+            "bg_warna": "#ffffff",
+            "bg_gambar": "",
+            "bg_scale": 100,
+            "bg_opacity": 65,
+            "bg_x": 0,
+            "bg_y": 0,
+            "btn_warna": "#4f46e5",
+            "btn_teks": "#ffffff"
+        }
+    }
+]

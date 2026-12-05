@@ -1,0 +1,309 @@
+[
+    {
+        "kode": "KMS-C741B",
+        "artist_id": "reonnel",
+        "nama_artist": "Reonnel",
+        "klien": "Salsa Anissa Fitri",
+        "gaya": "Normal",
+        "detail_custom": "",
+        "paket": "Full body",
+        "background": "Polos / Transparan",
+        "file_referensi": [],
+        "catatan": "",
+        "total": 200000,
+        "dp": 200000,
+        "harga_deal": true,
+        "tahap_index": 4,
+        "jumlah_revisi": 0,
+        "acc_tahap_index": -1,
+        "log_progres": [
+            {
+                "waktu": "28 Nov 2026 20:12",
+                "tahap": "Antre",
+                "pengirim": "sistem",
+                "tipe": "order",
+                "catatan": "Pesanan dibuat oleh Salsa Anissa Fitri dengan estimasi awal Rp 200.000."
+            },
+            {
+                "waktu": "28 Nov 2026 20:12",
+                "tahap": "Antre",
+                "pengirim": "sistem",
+                "tipe": "deal",
+                "catatan": "Artist menetapkan harga deal final sebesar Rp 200.000."
+            },
+            {
+                "waktu": "28 Nov 2026 20:12",
+                "tahap": "Antre",
+                "pengirim": "sistem",
+                "tipe": "bayar",
+                "catatan": "Artist menyelesaikan pelunasan sebesar Rp 200.000 (Status: LUNAS)."
+            },
+            {
+                "waktu": "28 Nov 2026 20:12",
+                "tahap": "Sketch",
+                "pengirim": "sistem",
+                "tipe": "tahap",
+                "catatan": "Progres pesanan dimajukan ke tahap Sketch."
+            },
+            {
+                "waktu": "28 Nov 2026 20:12",
+                "tahap": "Lineart",
+                "pengirim": "sistem",
+                "tipe": "tahap",
+                "catatan": "Progres pesanan dimajukan ke tahap Lineart."
+            },
+            {
+                "waktu": "28 Nov 2026 20:12",
+                "tahap": "Coloring",
+                "pengirim": "sistem",
+                "tipe": "tahap",
+                "catatan": "Progres pesanan dimajukan ke tahap Coloring."
+            },
+            {
+                "waktu": "28 Nov 2026 20:12",
+                "tahap": "Selesai",
+                "pengirim": "sistem",
+                "tipe": "tahap",
+                "catatan": "Progres pesanan dimajukan ke tahap Selesai."
+            }
+        ]
+    },
+    {
+        "kode": "KMS-1F817",
+        "artist_id": "shuganaii",
+        "nama_artist": "Shuganaii",
+        "klien": "Salsa Anissa Fitri",
+        "gaya": "Normal",
+        "detail_custom": "",
+        "paket": "Bust Up",
+        "background": "Polos / Transparan",
+        "file_referensi": [],
+        "catatan": "",
+        "total": 75000,
+        "dp": 0,
+        "harga_deal": true,
+        "tahap_index": 0,
+        "jumlah_revisi": 0,
+        "acc_tahap_index": -1,
+        "log_progres": [
+            {
+                "waktu": "28 Nov 2026 20:19",
+                "tahap": "Antre",
+                "pengirim": "sistem",
+                "tipe": "order",
+                "catatan": "Pesanan dibuat oleh Salsa Anissa Fitri dengan estimasi awal Rp 75.000."
+            },
+            {
+                "waktu": "01 Dec 2026 11:33",
+                "tahap": "Antre",
+                "pengirim": "client",
+                "tipe": "tanya",
+                "catatan": "bisa furry nggak",
+                "gambar": "",
+                "meta_info": "Tanya / Diskusi (Tidak memotong kuota revisi)"
+            },
+            {
+                "waktu": "01 Dec 2026 17:36",
+                "tahap": "Antre",
+                "pengirim": "client",
+                "tipe": "tanya",
+                "catatan": "halo",
+                "gambar": "",
+                "meta_info": "Tanya / Diskusi (Tidak memotong kuota revisi)"
+            },
+            {
+                "waktu": "01 Dec 2026 17:36",
+                "tahap": "Antre",
+                "pengirim": "client",
+                "tipe": "tanya",
+                "catatan": "heumm",
+                "gambar": "",
+                "meta_info": "Tanya / Diskusi (Tidak memotong kuota revisi)"
+            },
+            {
+                "waktu": "01 Dec 2026 17:37",
+                "tahap": "Antre",
+                "pengirim": "client",
+                "tipe": "tanya",
+                "catatan": "peh",
+                "gambar": "",
+                "meta_info": "Tanya / Diskusi (Tidak memotong kuota revisi)"
+            },
+            {
+                "waktu": "01 Dec 2026 17:40",
+                "tahap": "Antre",
+                "pengirim": "client",
+                "tipe": "tanya",
+                "catatan": "huy",
+                "gambar": "",
+                "meta_info": "Tanya / Diskusi (Tidak memotong kuota revisi)"
+            },
+            {
+                "waktu": "01 Dec 2026 17:40",
+                "tahap": "Antre",
+                "pengirim": "client",
+                "tipe": "tanya",
+                "catatan": "bruh",
+                "gambar": "",
+                "meta_info": "Tanya / Diskusi (Tidak memotong kuota revisi)"
+            },
+            {
+                "waktu": "01 Dec 2026 17:41",
+                "tahap": "Antre",
+                "pengirim": "client",
+                "tipe": "tanya",
+                "catatan": "eyu",
+                "gambar": "",
+                "meta_info": "Tanya / Diskusi (Tidak memotong kuota revisi)"
+            },
+            {
+                "waktu": "03 Dec 2026 01:59",
+                "tahap": "Antre",
+                "pengirim": "sistem",
+                "tipe": "deal",
+                "catatan": "Artist menetapkan harga deal final sebesar Rp 75.000."
+            },
+            {
+                "waktu": "03 Dec 2026 14:16",
+                "tahap": "Antre",
+                "pengirim": "sistem",
+                "tipe": "deal",
+                "catatan": "Artist menetapkan harga deal final sebesar Rp 75.000."
+            },
+            {
+                "waktu": "03 Dec 2026 14:16",
+                "tahap": "Antre",
+                "pengirim": "sistem",
+                "tipe": "deal",
+                "catatan": "Artist menetapkan harga deal final sebesar Rp 75.000."
+            }
+        ]
+    },
+    {
+        "kode": "KMS-14B46",
+        "artist_id": "reonnel",
+        "nama_artist": "Reonnel",
+        "klien": "salsa",
+        "gaya": "Normal",
+        "detail_custom": "",
+        "paket": "Full body",
+        "background": "Simple Background",
+        "file_referensi": [
+            "ref_6b13dea1144d1.jpeg"
+        ],
+        "catatan": "yang bagus yak",
+        "total": 225000,
+        "dp": 225000,
+        "harga_deal": true,
+        "tahap_index": 2,
+        "jumlah_revisi": 4,
+        "acc_tahap_index": 1,
+        "log_progres": [
+            {
+                "waktu": "05 Dec 2026 16:51",
+                "tahap": "Antre",
+                "pengirim": "sistem",
+                "tipe": "order",
+                "catatan": "Pesanan dibuat oleh salsa dengan estimasi awal Rp 220.000."
+            },
+            {
+                "waktu": "05 Dec 2026 16:52",
+                "tahap": "Antre",
+                "pengirim": "sistem",
+                "tipe": "deal",
+                "catatan": "Artist menetapkan harga deal final sebesar Rp 220.000."
+            },
+            {
+                "waktu": "05 Dec 2026 16:52",
+                "tahap": "Sketch",
+                "pengirim": "sistem",
+                "tipe": "tahap",
+                "catatan": "Progres pesanan dimajukan ke tahap Sketch."
+            },
+            {
+                "waktu": "05 Dec 2026 16:53",
+                "tahap": "Sketch",
+                "pengirim": "artist",
+                "tipe": "wip",
+                "catatan": "seperti ini ya kak",
+                "gambar": "file_6b13df1c24cee.jpeg",
+                "meta_info": ""
+            },
+            {
+                "waktu": "05 Dec 2026 16:53",
+                "tahap": "Sketch",
+                "pengirim": "sistem",
+                "tipe": "acc",
+                "catatan": "Client telah menyetujui (ACC) tahap Sketch. Artist dapat melanjutkan ke tahap berikutnya."
+            },
+            {
+                "waktu": "05 Dec 2026 16:54",
+                "tahap": "Sketch",
+                "pengirim": "client",
+                "tipe": "tanya",
+                "catatan": "halo",
+                "gambar": "",
+                "meta_info": "Tanya / Diskusi (Tidak memotong kuota revisi)"
+            },
+            {
+                "waktu": "05 Dec 2026 16:54",
+                "tahap": "Sketch",
+                "pengirim": "client",
+                "tipe": "revisi",
+                "catatan": "rev ya kak",
+                "gambar": "",
+                "meta_info": "Revisi ke-1 (Gratis)"
+            },
+            {
+                "waktu": "05 Dec 2026 16:54",
+                "tahap": "Sketch",
+                "pengirim": "client",
+                "tipe": "tanya",
+                "catatan": "as",
+                "gambar": "",
+                "meta_info": "Tanya / Diskusi (Tidak memotong kuota revisi)"
+            },
+            {
+                "waktu": "05 Dec 2026 16:54",
+                "tahap": "Sketch",
+                "pengirim": "client",
+                "tipe": "revisi",
+                "catatan": "as",
+                "gambar": "",
+                "meta_info": "Revisi ke-2 (Gratis)"
+            },
+            {
+                "waktu": "05 Dec 2026 16:55",
+                "tahap": "Sketch",
+                "pengirim": "client",
+                "tipe": "revisi",
+                "catatan": "kdsk",
+                "gambar": "",
+                "meta_info": "Revisi ke-3 (Gratis)"
+            },
+            {
+                "waktu": "05 Dec 2026 16:55",
+                "tahap": "Sketch",
+                "pengirim": "client",
+                "tipe": "revisi",
+                "catatan": "dfdf",
+                "gambar": "",
+                "meta_info": "Revisi ke-4 (Biaya tambahan +Rp 5.000)"
+            },
+            {
+                "waktu": "05 Dec 2026 20:43",
+                "tahap": "Sketch",
+                "pengirim": "sistem",
+                "tipe": "bayar",
+                "catatan": "Client menyelesaikan pelunasan sebesar Rp 225.000 (Status: LUNAS)."
+            },
+            {
+                "waktu": "05 Dec 2026 20:46",
+                "tahap": "Lineart",
+                "pengirim": "sistem",
+                "tipe": "tahap",
+                "catatan": "Progres pesanan dimajukan ke tahap Lineart."
+            }
+        ]
+    }
+]
